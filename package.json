@@ -1,0 +1,25 @@
+{
+    "name": "aoc2026",
+    "module": "index.ts",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "typecheck": "bun check"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/bun": "latest",
+        "eslint": "^10.16.0",
+        "globals": "^17.14.0",
+        "jiti": "^2.7.0",
+        "prettier": "3.10.1",
+        "typescript-eslint": "^8.74.0"
+    },
+    "peerDependencies": {
+        "typescript": "^7"
+    },
+    "dependencies": {
+        "@types/chalk": "^0.4.31",
+        "chalk": "^6.0.1"
+    }
+}
