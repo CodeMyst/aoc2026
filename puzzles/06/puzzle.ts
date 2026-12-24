@@ -51,9 +51,9 @@ export const solve: PuzzleSolver = {
     },
 
     part2: {
-        expectedResult: { example: 0, full: 0 },
+        expectedResult: { example: "0", full: "35,51" },
 
-        solve: (input: string): number => {
+        solve: (input: string): string => {
             type Node = {
                 connections: Set<number>;
                 coordinates?: [number, number];
@@ -87,7 +87,7 @@ export const solve: PuzzleSolver = {
                 connections.forEach((c) => addToGrid(start, c));
             }
 
-            if (grid.size < 20) return 0;
+            if (grid.size < 20) return "0";
 
             let curX = 0;
             const firstCorner = [...grid].filter((n) => n[1].connections.size == 2)[0]!;
@@ -164,9 +164,7 @@ export const solve: PuzzleSolver = {
 
             const [dx, dy] = rule!(walk(2026));
 
-            console.log(`${dx + 47},${dy + 30}`);
-
-            return 0;
+            return `${dx + 47},${dy + 30}`;
         }
     }
 };
